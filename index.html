@@ -102,70 +102,61 @@
 
     <main>
         <section class="hero" id="inicio">
-            <div class="hero__grid" aria-hidden="true"></div>
-            <div class="container hero__content">
-                <p class="eyebrow">Soldados GYM · Puente Alto</p>
-                <h1>Soldados GYM: Gimnasio y Artes Marciales en Puente Alto</h1>
-                <p class="hero__lead">
-                    Entrena en Puente Alto con programas de Jiu-Jitsu, Kickboxing, Taekwondo,
-                    acondicionamiento físico y entrenamiento de fuerza para niños, adolescentes y adultos.
-                </p>
-                <p class="hero__lead"><strong>¡Tu crecimiento es nuestra prioridad!</strong></p>
-                <div class="hero__actions">
-                    <a class="btn" href="#contacto">Agenda tu primera clase</a>
-                    <a class="btn btn--ghost" href="#horarios">Ver horarios</a>
+            <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Imagen 1"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+                        aria-label="Imagen 2"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+                        aria-label="Imagen 3"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"
+                        aria-label="Imagen 4"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"
+                        aria-label="Imagen 5"></button>
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="5"
+                        aria-label="Imagen 6"></button>
                 </div>
-                <ul class="hero__stats">
-                    <li><strong>Niños</strong><span>y adolescentes</span></li>
-                    <li><strong>Adultos</strong><span>todos los niveles</span></li>
-                </ul>
-                <!-- Carousel de imagenes -->
-                <div id="heroCarousel" class="carousel slide mb-4 " data-bs-ride="carousel" style="margin-top: 5%;">
-                    <div class="carousel-indicators">
-                        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
-                            aria-current="true" aria-label="Imagen 1"></button>
-                        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
-                            aria-label="Imagen 2"></button>
-                        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
-                            aria-label="Imagen 3"></button>
-                        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"
-                            aria-label="Imagen 4"></button>
-                        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"
-                            aria-label="Imagen 5"></button>
-                        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="5"
-                            aria-label="Imagen 6"></button>
+                <div class="carousel-inner" id="carrusel_principal">
+                    <div class="carousel-item active">
+                        <img src="img/img1.jpg" alt="Entrenamiento en grupo en tatami">
                     </div>
-                    <div class="carousel-inner rounded shadow" style="min-height:350px;">
-                        <div class="carousel-item active">
-                            <img src="img/img1.jpeg" class="d-block w-100 img-fluid" alt="Entrenamiento en grupo en tatami" style="object-fit:cover; width:100%; max-height:450px; height:45vw; min-height:200px;">
-                        </div>
-                        <div class="carousel-item">
-                            <img src="img/img2.jpeg" class="d-block w-100 img-fluid" alt="Clases para niños y adolescentes" style="object-fit:cover; width:100%; max-height:450px; height:45vw; min-height:200px;">
-                        </div>
-                        <div class="carousel-item">
-                            <img src="img/img3.jpeg" class="d-block w-100 img-fluid" alt="Competencia local de Jiu-Jitsu" style="object-fit:cover; width:100%; max-height:450px; height:45vw; min-height:200px;">
-                        </div>
-                        <div class="carousel-item">
-                            <img src="img/img4.jpeg" class="d-block w-100 img-fluid" alt="Competencia local de Jiu-Jitsu" style="object-fit:cover; width:100%; max-height:450px; height:45vw; min-height:200px;">
-                        </div>
-                        <div class="carousel-item">
-                            <img src="img/img5.jpeg" class="d-block w-100 img-fluid" alt="Competencia local de Jiu-Jitsu" style="object-fit:cover; width:100%; max-height:450px; height:45vw; min-height:200px;">
-                        </div>
-                        <div class="carousel-item">
-                            <img src="img/img6.jpeg" class="d-block w-100 img-fluid" alt="Competencia local de Jiu-Jitsu" style="object-fit:cover; width:100%; max-height:450px; height:45vw; min-height:200px;">
-      
-                        </div>
+                    <div class="carousel-item">
+                        <img src="img/img2.jpg" alt="Clases para niños y adolescentes">
                     </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel"
-                        data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Anterior</span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel"
-                        data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Siguiente</span>
-                    </button>
+                    <div class="carousel-item">
+                        <img src="img/img3.jpeg" alt="Competencia local de Jiu-Jitsu">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/img4.jpg" alt="Competencia local de Jiu-Jitsu">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/img5.jpg" alt="Competencia local de Jiu-Jitsu">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/img6.jpeg" alt="Competencia local de Jiu-Jitsu">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+                <div class="hero-carousel__caption">
+                    <p class="eyebrow">Soldados GYM · Puente Alto</p>
+                    <h1>Soldados GYM: Gimnasio y Artes Marciales en Puente Alto</h1>
+                    <p class="hero__lead">
+                        Entrena en Puente Alto con programas de Jiu-Jitsu, Kickboxing, Taekwondo,
+                        acondicionamiento físico y entrenamiento de fuerza para niños, adolescentes y adultos.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="btn btn--ghost" href="#contacto">Agenda tu primera clase</a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -269,36 +260,153 @@
                     <p>Elige el programa que mejor se adapte a tu edad y objetivos. Todos parten desde la técnica base.
                     </p>
                 </header>
-                <div class="cards">
-                    <article class="card card--programa">
-                        <img src="img/kick.jpg" alt="Clase de Kickboxing en Soldados GYM" class="card__image">
-                        <div class="card__body">
+                <div class="programas-grid">
+                    <article class="programa">
+                        <div id="carouselKick" class="carousel slide programa-carousel programa-carousel--single">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="img/kick.jpg" alt="Clase de Kickboxing en Soldados GYM">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="programa__body">
                             <h3>Kickboxing</h3>
                             <p>El kickboxing es una disciplina que combina técnicas de boxeo y artes marciales.</p>
                         </div>
                     </article>
-                    <article class="card card--programa">
-                        <img src="img/taekwondo.jpg" alt="Clase de Taekwondo en Soldados GYM" class="card__image">
-                        <div class="card__body">
+
+                    <article class="programa">
+                        <div id="carouselTaekwondo" class="carousel slide programa-carousel" data-bs-ride="carousel"
+                            data-bs-interval="4500">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="img/taekwondo/taek-01.JPG" alt="Clase de Taekwondo en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/taekwondo/taek-02.JPG" alt="Entrenamiento de Taekwondo en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/taekwondo/taek-03.JPG" alt="Práctica de Taekwondo en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/taekwondo/taek-04.JPG" alt="Alumnos de Taekwondo en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/taekwondo/taek-05.JPG" alt="Técnica de Taekwondo en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/taekwondo/taek-06.JPG" alt="Grupo de Taekwondo en Soldados GYM">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselTaekwondo"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Anterior</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselTaekwondo"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Siguiente</span>
+                            </button>
+                        </div>
+                        <div class="programa__body">
                             <h3>Taekwondo</h3>
                             <p>El taekwondo es un arte marcial de origen coreano
                                 que desarrolla la técnica, la disciplina, la coordinación y la condición física.</p>
                         </div>
                     </article>
-                    <article class="card card--programa">
-                        <img src="img/jiujitsu.jpg" alt="Clase de Jiu-Jitsu brasileño en Soldados GYM"
-                            class="card__image">
-                        <div class="card__body">
+
+                    <article class="programa">
+                        <div id="carouselBjj" class="carousel slide programa-carousel" data-bs-ride="carousel"
+                            data-bs-interval="5000">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="img/bjj/bjj-01.JPG" alt="Clase de Jiu-Jitsu brasileño en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/bjj/bjj-02.JPG" alt="Entrenamiento de Jiu-Jitsu en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/bjj/bjj-03.JPG" alt="Práctica de Jiu-Jitsu en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/bjj/bjj-04.JPG" alt="Técnica de Jiu-Jitsu en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/bjj/bjj-05.JPG" alt="Alumnos de Jiu-Jitsu en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/bjj/bjj-06.JPG" alt="Grupo de Jiu-Jitsu en Soldados GYM">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselBjj"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Anterior</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselBjj"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Siguiente</span>
+                            </button>
+                        </div>
+                        <div class="programa__body">
                             <h3>Jiu-Jitsu brasileño</h3>
                             <p>El Jiu-Jitsu brasileño es una disciplina ideal para quienes buscan
                                 mejorar su condición
                                 física, fortalecer su cuerpo y desarrollar habilidades de defensa personal.</p>
                         </div>
                     </article>
-                    <article class="card card--programa">
-                        <img src="img/acondicionamiento.png" alt="Acondicionamiento físico en Soldados GYM"
-                            class="card__image">
-                        <div class="card__body">
+
+                    <article class="programa">
+                        <div id="carouselAcondicionamiento" class="carousel slide programa-carousel"
+                            data-bs-ride="carousel" data-bs-interval="5500">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="img/acondicionamiento/aco-01.JPG"
+                                        alt="Acondicionamiento físico en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/acondicionamiento/aco-02.JPG"
+                                        alt="Entrenamiento de acondicionamiento físico en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/acondicionamiento/aco-03.JPG"
+                                        alt="Clase de acondicionamiento físico en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/acondicionamiento/aco-04.JPG"
+                                        alt="Ejercicio de fuerza en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/acondicionamiento/aco-05.JPG"
+                                        alt="Grupo de acondicionamiento físico en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/acondicionamiento/aco-06.JPG"
+                                        alt="Sesión de acondicionamiento físico en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/acondicionamiento/aco-08.JPG"
+                                        alt="Entrenamiento funcional en Soldados GYM">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/acondicionamiento/aco-09.JPG"
+                                        alt="Acondicionamiento en grupo en Soldados GYM">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button"
+                                data-bs-target="#carouselAcondicionamiento" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Anterior</span>
+                            </button>
+                            <button class="carousel-control-next" type="button"
+                                data-bs-target="#carouselAcondicionamiento" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Siguiente</span>
+                            </button>
+                        </div>
+                        <div class="programa__body">
                             <h3>Acondicionamiento físico</h3>
                             <p>Acondicionamiento físico es ideal para quienes buscan mejorar su
                                 condición
